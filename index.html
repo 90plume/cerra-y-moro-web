@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cerra y Moro | Servicios</title>
+  <!-- COMPLETAR: descripción corta para Google -->
+  <meta name="description" content="Cerra y Moro: [descripción breve de la empresa y sus servicios].">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Cerra y Moro, inicio">
+        <!-- COMPLETAR: reemplazar por <img src="assets/img/logo.svg" alt="Cerra y Moro"> -->
+        <span class="logo__mark">CM</span>
+        <span class="logo__text">Cerra <em>y</em> Moro</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#empresa">Empresa</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#contacto" class="btn btn--small">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <!-- COMPLETAR: foto principal en assets/img/hero.jpg (horizontal, mínimo 1920px de ancho) -->
+      <div class="hero__bg placeholder" data-label="FOTO PRINCIPAL"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="eyebrow">[Rubro de la empresa]</p>
+        <h1>Cerra <span>y</span> Moro</h1>
+        <p class="hero__lead">[Frase corta que diga qué hacen. Ej: "Soluciones integrales en ... para la industria y el comercio".]</p>
+        <div class="hero__actions">
+          <a href="#servicios" class="btn">Nuestros servicios</a>
+          <a href="#contacto" class="btn btn--ghost">Pedí un presupuesto</a>
+        </div>
+      </div>
+      <a href="#empresa" class="scroll-hint">Deslizá</a>
+    </section>
+
+    <!-- ============ EMPRESA ============ -->
+    <section class="section" id="empresa">
+      <div class="container split">
+        <div class="split__text reveal">
+          <p class="eyebrow">Nuestra empresa</p>
+          <h2>Quiénes somos</h2>
+          <p><strong>Cerra y Moro</strong> es una empresa dedicada a [COMPLETAR: actividad principal]. Brindamos [COMPLETAR: servicios principales] a [COMPLETAR: tipo de clientes] en [COMPLETAR: zona/ciudad].</p>
+          <p>[COMPLETAR: un párrafo sobre la historia: cuándo y cómo nació la empresa, quiénes la fundaron.]</p>
+        </div>
+        <!-- COMPLETAR: foto del equipo, del taller o de una obra en assets/img/empresa.jpg -->
+        <div class="split__media placeholder reveal" data-label="FOTO EMPRESA / EQUIPO"></div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat reveal">
+          <span class="stat__num">[XX]</span>
+          <span class="stat__label">años de experiencia</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">[XXX]</span>
+          <span class="stat__label">trabajos realizados</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">[XX]</span>
+          <span class="stat__label">personas en el equipo</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">[X]</span>
+          <span class="stat__label">provincias / zonas atendidas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VALORES ============ -->
+    <section class="section section--dark" id="valores">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">Lo que nos mueve</p>
+        <h2>Nuestros valores</h2>
+        <!-- COMPLETAR: confirmar o cambiar los valores -->
+        <ul class="values">
+          <li class="reveal">Calidad</li>
+          <li class="reveal">Seguridad</li>
+          <li class="reveal">Compromiso</li>
+          <li class="reveal">Responsabilidad</li>
+          <li class="reveal">Innovación</li>
+        </ul>
+        <p class="values__note reveal">Trabajamos con personal capacitado, cumpliendo las normas de seguridad vigentes y cuidando el medio ambiente en cada trabajo. [COMPLETAR o ajustar]</p>
+      </div>
+    </section>
+
+    <!-- ============ MISIÓN / VISIÓN / COMPROMISO ============ -->
+    <section class="section">
+      <div class="container cards-3">
+        <article class="card reveal">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+          </div>
+          <h3>Misión</h3>
+          <p>[COMPLETAR: qué hace la empresa todos los días y para quién. Ej: "Brindar servicios de ... con altos estándares de calidad y seguridad, convirtiéndonos en aliados de nuestros clientes".]</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Visión</h3>
+          <p>[COMPLETAR: adónde quiere llegar la empresa. Ej: "Ser referentes en ... en la región, con un servicio de excelencia y mejora continua".]</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 12l-8 8-8-8a5 5 0 017-7l1 1 1-1a5 5 0 017 7z"/></svg>
+          </div>
+          <h3>Compromiso</h3>
+          <p>[COMPLETAR: cómo acompañan al cliente. Ej: "Asistencia técnica permanente durante todo el proyecto, con personal especializado".]</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section section--alt" id="servicios">
+      <div class="container">
+        <p class="eyebrow">Qué hacemos</p>
+        <h2>Servicios</h2>
+        <p class="section__intro">[COMPLETAR: una línea que resuma los servicios.]</p>
+        <!-- COMPLETAR: una tarjeta por servicio. Copiar/pegar un <article> para agregar más. Fotos en assets/img/servicio-1.jpg, etc. -->
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__img placeholder" data-label="FOTO SERVICIO 1"></div>
+            <div class="service__body">
+              <h3>[Servicio 1]</h3>
+              <p>[Descripción breve del servicio: qué incluye y para quién es.]</p>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="service__img placeholder" data-label="FOTO SERVICIO 2"></div>
+            <div class="service__body">
+              <h3>[Servicio 2]</h3>
+              <p>[Descripción breve del servicio: qué incluye y para quién es.]</p>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="service__img placeholder" data-label="FOTO SERVICIO 3"></div>
+            <div class="service__body">
+              <h3>[Servicio 3]</h3>
+              <p>[Descripción breve del servicio: qué incluye y para quién es.]</p>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="service__img placeholder" data-label="FOTO SERVICIO 4"></div>
+            <div class="service__body">
+              <h3>[Servicio 4]</h3>
+              <p>[Descripción breve del servicio: qué incluye y para quién es.]</p>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="service__img placeholder" data-label="FOTO SERVICIO 5"></div>
+            <div class="service__body">
+              <h3>[Servicio 5]</h3>
+              <p>[Descripción breve del servicio: qué incluye y para quién es.]</p>
+            </div>
+          </article>
+          <article class="service reveal">
+            <div class="service__img placeholder" data-label="FOTO SERVICIO 6"></div>
+            <div class="service__body">
+              <h3>[Servicio 6]</h3>
+              <p>[Descripción breve del servicio: qué incluye y para quién es.]</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICACIONES / NOVEDAD ============ -->
+    <!-- COMPLETAR: si la empresa no tiene certificaciones o habilitaciones, se puede borrar esta sección -->
+    <section class="section" id="certificaciones">
+      <div class="container highlight reveal">
+        <div class="highlight__badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>
+        </div>
+        <div>
+          <p class="eyebrow">Novedad institucional</p>
+          <h2>Certificaciones y habilitaciones</h2>
+          <p>[COMPLETAR: certificaciones (ej. ISO 9001), habilitaciones municipales, provinciales o nacionales, seguros, membresías, etc.]</p>
+          <div class="highlight__actions">
+            <!-- COMPLETAR: subir PDFs a assets/docs/ y poner la ruta en href -->
+            <a href="#" class="btn btn--outline">Descargar certificado</a>
+            <a href="#" class="btn btn--outline">Política de calidad</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRABAJOS / GALERÍA ============ -->
+    <section class="section section--alt" id="trabajos">
+      <div class="container">
+        <p class="eyebrow">Obras y proyectos</p>
+        <h2>Trabajos realizados</h2>
+        <!-- COMPLETAR: fotos en assets/img/trabajo-1.jpg ... trabajo-8.jpg -->
+        <div class="gallery">
+          <figure class="gallery__item placeholder reveal" data-label="TRABAJO 1"><figcaption>[Cliente / lugar]</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide placeholder reveal" data-label="TRABAJO 2"><figcaption>[Cliente / lugar]</figcaption></figure>
+          <figure class="gallery__item placeholder reveal" data-label="TRABAJO 3"><figcaption>[Cliente / lugar]</figcaption></figure>
+          <figure class="gallery__item placeholder reveal" data-label="TRABAJO 4"><figcaption>[Cliente / lugar]</figcaption></figure>
+          <figure class="gallery__item placeholder reveal" data-label="TRABAJO 5"><figcaption>[Cliente / lugar]</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide placeholder reveal" data-label="TRABAJO 6"><figcaption>[Cliente / lugar]</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTES ============ -->
+    <section class="section" id="clientes">
+      <div class="container">
+        <p class="eyebrow">Confían en nosotros</p>
+        <h2>Nuestros clientes</h2>
+        <!-- COMPLETAR: logos en assets/img/clientes/ (PNG con fondo transparente) -->
+        <div class="clients">
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+          <div class="client placeholder" data-label="LOGO"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section section--dark" id="contacto">
+      <div class="container contact">
+        <div class="contact__info">
+          <p class="eyebrow eyebrow--light">Hablemos</p>
+          <h2>Contacto</h2>
+          <ul class="contact__list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>[Dirección, ciudad, provincia]</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>[Lunes a viernes de XX a XX hs]</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+              <a href="tel:+540000000000">[Teléfono]</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:contacto@ejemplo.com">[email@empresa.com]</a>
+            </li>
+            <li class="contact__urgent">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>
+              <span>Urgencias 24 hs: <a href="tel:+540000000000">[Teléfono de guardia]</a></span>
+            </li>
+          </ul>
+          <!-- COMPLETAR: reemplazar por el mapa de Google Maps (Compartir > Insertar un mapa) -->
+          <div class="map placeholder" data-label="MAPA DE UBICACIÓN"></div>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate>
+          <h3>Pedí tu presupuesto</h3>
+          <label>Nombre y apellido<input type="text" name="nombre" required></label>
+          <label>Empresa<input type="text" name="empresa"></label>
+          <div class="form-row">
+            <label>Email<input type="email" name="email" required></label>
+            <label>Teléfono<input type="tel" name="telefono"></label>
+          </div>
+          <label>Servicio de interés
+            <select name="servicio">
+              <option>[Servicio 1]</option>
+              <option>[Servicio 2]</option>
+              <option>[Servicio 3]</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+          <button type="submit" class="btn btn--full">Enviar consulta</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ TRABAJÁ CON NOSOTROS ============ -->
+    <section class="section section--accent">
+      <div class="container cta reveal">
+        <div>
+          <h2>¿Querés trabajar con nosotros?</h2>
+          <p>Mandanos tu CV y nos pondremos en contacto.</p>
+        </div>
+        <!-- COMPLETAR: email de RR.HH. o link a un formulario -->
+        <a href="mailto:rrhh@ejemplo.com?subject=CV%20-%20Cerra%20y%20Moro" class="btn btn--dark">Enviar CV</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo logo--light">
+          <span class="logo__mark">CM</span>
+          <span class="logo__text">Cerra <em>y</em> Moro</span>
+        </a>
+        <p>[COMPLETAR: una línea sobre la empresa.]</p>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <a href="#empresa">Empresa</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <span>[Dirección]</span>
+        <span>[Teléfono]</span>
+        <span>[Email]</span>
+        <span>CUIT: [XX-XXXXXXXX-X]</span>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <!-- COMPLETAR: links a redes -->
+        <div class="social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.5M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Cerra y Moro. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- COMPLETAR: número de WhatsApp en formato internacional sin + ni espacios (ej. 5492910000000) -->
+  <a href="https://wa.me/540000000000" class="whatsapp" aria-label="Escribinos por WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
